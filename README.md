@@ -1,3 +1,3 @@
-# mana-tkinter-lietotne
+# mana-pygame
 AG 10 klase 
 Kekic is autors Dergi Dver meme.
